@@ -34,7 +34,7 @@ A dual optimizer (ΔG stacking + MFE via ViennaRNA) with two modes — greedy an
 
 Figures recomputed with Turner parameters (September 2026); the earlier table used SantaLucia, hence the different scale.
 
-Both modes outperform both commercial vaccines on both thermodynamic axes simultaneously. The beam search integrates MFE into the codon selection (via RNAfold checkpoints every 10 codons), gaining significant MFE improvement (−0.370 vs −0.345) over greedy with negligible ΔG trade-off. The optimizer code is not included in this repository (patent P202630522).
+Both modes outperform both commercial vaccines on both thermodynamic axes simultaneously. The beam search integrates MFE into the codon selection (via RNAfold checkpoints every 10 codons), gaining significant MFE improvement (−0.370 vs −0.345) over greedy with negligible ΔG trade-off. The optimizer code is not included in this repository: it is kept unpublished.
 
 ## Repository structure
 
@@ -72,7 +72,7 @@ jupyter notebook notebooks/
 
 ## Shared engine
 
-The thermodynamic engine (`core/energy.py`) ships both nearest-neighbor parameter sets: SantaLucia (1998), measured on DNA duplexes, and Turner/Xia (1998/2004), measured on RNA. **Since September 2026 the default is Turner**, because the substrate here is mRNA. The same code powers [EnergyFingerprint](https://github.com/josevilar-qbioai/energyfingerprint) for missense variant classification (patent P202630522, OEPM 2026).
+The thermodynamic engine (`core/energy.py`) ships both nearest-neighbor parameter sets: SantaLucia (1998), measured on DNA duplexes, and Turner/Xia (1998/2004), measured on RNA. **Since September 2026 the default is Turner**, because the substrate here is mRNA. The same code powers [EnergyFingerprint](https://github.com/josevilar-qbioai/energyfingerprint) for missense variant classification.
 
 ### Parametrization and the figures in this repository
 
@@ -112,9 +112,9 @@ If you use this code or data, please cite:
 - SantaLucia (1998) — [doi:10.1073/pnas.95.4.1460](https://doi.org/10.1073/pnas.95.4.1460)
 - LinearDesign (Zhang et al. 2023) — [doi:10.1038/s41586-023-06127-z](https://doi.org/10.1038/s41586-023-06127-z)
 
-## Patent notice
+## Method
 
-The nearest-neighbor stacking thermodynamic profiling method used in this work is protected under Spanish Patent Application **P202630522** ("Método de huella termodinámica del mRNA", OEPM 2026). The code in this repository is released under the MIT License for academic and research purposes. Commercial use of the patented method may require a license from the patent holder.
+A Spanish patent application covering the nearest-neighbor stacking thermodynamic profiling method (**P202630522**, "Método de huella termodinámica del mRNA", OEPM, April 2026) was filed and **is not being pursued**. The method therefore carries no patent restriction: it is free to use, commercial use included. The code in this repository is released under the MIT License.
 
 ## License
 
